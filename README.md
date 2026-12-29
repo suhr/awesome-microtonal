@@ -11,6 +11,7 @@ A curated list of useful resources for writing microtonal music.
 - [n-EDO plugin](https://github.com/euwbah/musescore-n-tet-plugins) for [MuseScore](https://musescore.org/)
 - [tune](https://github.com/Woyten/tune) CLI
 - [Online Terpstra Keyboard](http://terpstrakeyboard.com/web-app/keys.htm)
+- [Hex MIDI](https://hexmidi.com/microtonal-keyboard.html) — isomorphic & microtonal keyboard (Web, iOS, Android, macOS, Windows) with EDO/world scales, Scala (.scl/.kbm) support, SoundFont synth, and MPE/MTS MIDI
 - [WereSoCool](https://github.com/xasopheno/WereSoCool) — a language for composing microtonal music geometrically
 
 ## Synths
