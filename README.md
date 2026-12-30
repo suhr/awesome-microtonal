@@ -13,6 +13,7 @@ A curated list of useful resources for writing microtonal music.
 - [Online Terpstra Keyboard](http://terpstrakeyboard.com/web-app/keys.htm)
 - [Hex MIDI](https://hexmidi.com/microtonal-keyboard.html) — isomorphic & microtonal keyboard (Web, iOS, Android, macOS, Windows) with EDO/world scales, Scala (.scl/.kbm) support, SoundFont synth, and MPE/MTS MIDI
 - [WereSoCool](https://github.com/xasopheno/WereSoCool) — a language for composing microtonal music geometrically
+- [music](https://github.com/ttm/music) — a Python package that synthesizes notes at any frequency in Hz, for any EDO, ratio or scale ([example](https://ttm.github.io/music/recipes/temperament.html): just and equal-tempered thirds)
 
 ## Synths
 
